@@ -1,0 +1,24 @@
+{
+ "name": "creator-ui-editor",
+ "version": "1.2.1",
+ "description": "Claude skill: edits raw talking-head videos in the Creator UI style. Number chips, phone messages, ring timer, before/after cards, two-font captions. For how-to and tips reels. Runs on your PC.",
+ "author": {
+  "name": "vanshsharma69",
+  "url": "https://github.com/vanshsharma69"
+ },
+ "repository": "https://github.com/vanshsharma69/creator-ui-editor",
+ "license": "MIT",
+ "keywords": [
+  "video-editing",
+  "reels",
+  "shorts",
+  "talking-head",
+  "captions",
+  "motion-graphics",
+  "remotion",
+  "ffmpeg",
+  "claude",
+  "claude-code",
+  "claude-skill"
+ ]
+}

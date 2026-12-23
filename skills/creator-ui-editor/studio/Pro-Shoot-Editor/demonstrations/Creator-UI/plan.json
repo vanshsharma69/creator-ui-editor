@@ -1,0 +1,228 @@
+{
+ "title": "Creator UI example",
+ "look": "Style: Creator UI.",
+ "note": "A made-up talk about editing, recorded with a drawn presenter.",
+ "beats": [
+  {
+   "from": 0,
+   "to": 2.8,
+   "src": 1,
+   "role": "hook",
+   "text": "Nobody stops for a perfect video.",
+   "pick": 1,
+   "options": [
+    {
+     "scene": "strip behind head",
+     "name": "Videos slide by",
+     "what": "A row of video cards slides behind the head",
+     "why": "Speaker, reason to watch and picture at once"
+    },
+    {
+     "scene": "face",
+     "name": "Speaker only",
+     "what": "Big captions only",
+     "why": "Calm, the voice leads"
+    }
+   ]
+  },
+  {
+   "from": 2.8,
+   "to": 5,
+   "src": 4.4,
+   "role": "describe",
+   "text": "They stop for a clear one.",
+   "pick": 1,
+   "options": [
+    {
+     "scene": "notify",
+     "name": "Phone message",
+     "what": "'Someone stopped scrolling' pops up on 'clear'",
+     "why": "The result as a familiar picture"
+    },
+    {
+     "scene": "cluster behind head",
+     "name": "Word behind the head",
+     "what": "'clear' very big",
+     "why": "Calmer"
+    }
+   ]
+  },
+  {
+   "from": 5,
+   "to": 8.5,
+   "src": 8,
+   "role": "announce",
+   "text": "In the first three seconds, your viewer asks only one thing.",
+   "pick": 1,
+   "options": [
+    {
+     "scene": "timer + lowblur captions",
+     "name": "Ring timer",
+     "what": "A ring fills in three seconds",
+     "why": "Time becomes visible"
+    },
+    {
+     "scene": "face",
+     "name": "Speaker only",
+     "what": "Small punch-in on 'viewer'",
+     "why": "Calm, the voice leads"
+    }
+   ]
+  },
+  {
+   "from": 8.5,
+   "to": 10,
+   "src": 10.8,
+   "role": "problem",
+   "text": "Is this for me?",
+   "pick": 1,
+   "options": [
+    {
+     "scene": "notify",
+     "name": "Phone message",
+     "what": "'Is this for me?' from 'Your viewer'",
+     "why": "The viewer really speaks"
+    },
+    {
+     "scene": "words",
+     "name": "One word at a time",
+     "what": "'for' and 'me?' fill the screen",
+     "why": "Stronger, but no face"
+    }
+   ]
+  },
+  {
+   "from": 10,
+   "to": 11.8,
+   "src": 12.9,
+   "role": "list",
+   "text": "So say it first.",
+   "pick": 1,
+   "options": [
+    {
+     "scene": "chip chapter",
+     "name": "Number chip 1",
+     "what": "Chip 1 with 'Say it first'",
+     "why": "Same place for every point"
+    },
+    {
+     "scene": "face",
+     "name": "Speaker only",
+     "what": "Only the caption",
+     "why": "Calm, the voice leads"
+    }
+   ]
+  },
+  {
+   "from": 11.8,
+   "to": 13.3,
+   "src": 15,
+   "role": "list",
+   "text": "Then cut the pauses,",
+   "pick": 1,
+   "options": [
+    {
+     "scene": "compare",
+     "name": "Before and after",
+     "what": "A clock 'with pauses', then a bolt 'cut'",
+     "why": "The difference in one picture"
+    },
+    {
+     "scene": "window dark",
+     "name": "List window",
+     "what": "Pauses are ticked off",
+     "why": "More detail"
+    }
+   ]
+  },
+  {
+   "from": 13.3,
+   "to": 16,
+   "src": 17.5,
+   "role": "list",
+   "text": "put the big word on the screen,",
+   "pick": 1,
+   "options": [
+    {
+     "scene": "words",
+     "name": "One word at a time",
+     "what": "put, the, BIG, word fill the screen",
+     "why": "The word shows what it says"
+    },
+    {
+     "scene": "cluster front + shade",
+     "name": "Big word in front",
+     "what": "'big word' over the lower third",
+     "why": "Keeps the face"
+    }
+   ]
+  },
+  {
+   "from": 16,
+   "to": 17.6,
+   "src": 20,
+   "role": "list",
+   "text": "and leave one quiet moment.",
+   "pick": 1,
+   "options": [
+    {
+     "scene": "chip chapter",
+     "name": "Number chip 4",
+     "what": "Chip 4, nothing else moves",
+     "why": "The quiet moment is really quiet"
+    },
+    {
+     "scene": "face",
+     "name": "Speaker only",
+     "what": "No graphics",
+     "why": "Calm, the voice leads"
+    }
+   ]
+  },
+  {
+   "from": 17.6,
+   "to": 19.8,
+   "src": 22,
+   "role": "describe",
+   "text": "Good editing isn't more effects.",
+   "pick": 1,
+   "options": [
+    {
+     "scene": "window dark",
+     "name": "Checklist",
+     "what": "'More effects' with a cross",
+     "why": "The lesson as a list to remember"
+    },
+    {
+     "scene": "compare",
+     "name": "Before and after",
+     "what": "Many icons against one",
+     "why": "A second time in one video"
+    }
+   ]
+  },
+  {
+   "from": 19.8,
+   "to": 22,
+   "src": 25,
+   "role": "cta",
+   "text": "It's less noise.",
+   "pick": 1,
+   "options": [
+    {
+     "scene": "window dark",
+     "name": "Checklist, second line",
+     "what": "'Less noise' with a tick, highlighted",
+     "why": "Ends the list"
+    },
+    {
+     "scene": "end card",
+     "name": "End card",
+     "what": "'Less noise' and one action",
+     "why": "When there is a real call to action"
+    }
+   ]
+  }
+ ],
+ "assets": []
+}

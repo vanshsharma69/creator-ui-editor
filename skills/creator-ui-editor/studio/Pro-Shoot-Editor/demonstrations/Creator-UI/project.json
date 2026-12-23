@@ -1,0 +1,24 @@
+{
+ "id": "example-creator-ui",
+ "source": "raw.mp4",
+ "sha256": "284a3a6aafb5d01b99262e5fe6777ca240d8164b3982fcd17876a06709d2239e",
+ "status": "inspected",
+ "demo": true,
+ "probe": {
+  "width": 1080,
+  "height": 1920,
+  "fps": 30.0,
+  "duration": 27.681,
+  "video_codec": "h264",
+  "pix_fmt": "yuv420p",
+  "transfer": "bt709",
+  "primaries": "bt709",
+  "bit_rate": 767946,
+  "rotation": 0,
+  "audio": {
+   "codec": "aac",
+   "rate": 48000,
+   "channels": 1
+  }
+ }
+}

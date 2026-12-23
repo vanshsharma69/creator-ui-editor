@@ -1,0 +1,15 @@
+{
+ "name": "creator-ui-editor",
+ "owner": {
+  "name": "vanshsharma69",
+  "url": "https://github.com/vanshsharma69"
+ },
+ "description": "Creator UI Editor: a Claude skill for how-to and tips reels",
+ "plugins": [
+  {
+   "name": "creator-ui-editor",
+   "source": "./",
+   "description": "Claude skill: edits raw talking-head videos in the Creator UI style. Number chips, phone messages, ring timer, before/after cards, two-font captions. For how-to and tips reels. Runs on your PC."
+  }
+ ]
+}

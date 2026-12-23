@@ -1,0 +1,963 @@
+{
+ "schema": "pse-timeline/1",
+ "demo": true,
+ "project": {
+  "id": "example-creator-ui",
+  "title": "Creator UI example",
+  "fps": 30,
+  "width": 1080,
+  "height": 1920,
+  "duration": 21.97,
+  "style": "creator-ui"
+ },
+ "theme": {
+  "ink": "#0B1024",
+  "paper": "#F6F2E8",
+  "text": "#FFFFFF",
+  "accent": "#2F6BFF",
+  "accent2": "#7FA8FF",
+  "fontMain": "Inter Tight",
+  "fontKey": "Inter Tight",
+  "weightMain": 600,
+  "weightKey": 800,
+  "tracking": -0.04
+ },
+ "plate": {
+  "type": "dots",
+  "color": "ink"
+ },
+ "sources": {
+  "main": {
+   "file": "raw.mp4",
+   "words": "words.json",
+   "licence": "own drawing and synthetic voice, MIT",
+   "credit": "Original presenter drawn for this project",
+   "background_blur": 20,
+   "face": [
+    0.344,
+    0.28,
+    0.313,
+    0.212
+   ],
+   "colour": {
+    "correction": {
+     "temp": 0.0,
+     "tint": 0.0,
+     "black_in": 12.63427734375,
+     "white_in": 99.86572265625,
+     "face_L": 50.2197265625
+    },
+    "look": "clean-bright",
+    "adjust": {},
+    "sharpen": 0.1,
+    "bloom": 0.05
+   }
+  }
+ },
+ "assets": [],
+ "video": [
+  {
+   "id": "s0",
+   "source": "main",
+   "in": 0.46,
+   "out": 3.26,
+   "at": 0.0,
+   "camera": [
+    {
+     "t": 0,
+     "scale": 1.04,
+     "fx": 0.5,
+     "fy": 0.4
+    }
+   ],
+   "push": 0.8
+  },
+  {
+   "id": "s1",
+   "source": "main",
+   "in": 3.73,
+   "out": 5.93,
+   "at": 2.8,
+   "camera": [
+    {
+     "t": 0,
+     "scale": 1.18,
+     "fx": 0.5,
+     "fy": 0.36
+    },
+    {
+     "t": 1.31,
+     "scale": 1.18,
+     "fx": 0.5,
+     "fy": 0.36
+    },
+    {
+     "t": 1.59,
+     "ease": "expoOut",
+     "scale": 1.34,
+     "fx": 0.5,
+     "fy": 0.35
+    }
+   ],
+   "push": 0.8
+  },
+  {
+   "id": "s2",
+   "source": "main",
+   "in": 6.94,
+   "out": 10.46,
+   "at": 5.0,
+   "camera": [
+    {
+     "t": 0,
+     "scale": 1.04,
+     "fx": 0.5,
+     "fy": 0.4
+    },
+    {
+     "t": 1.57,
+     "scale": 1.04,
+     "fx": 0.5,
+     "fy": 0.4
+    },
+    {
+     "t": 1.85,
+     "ease": "expoOut",
+     "scale": 1.18,
+     "fx": 0.5,
+     "fy": 0.36
+    }
+   ],
+   "push": 0.8
+  },
+  {
+   "id": "s3",
+   "source": "main",
+   "in": 10.83,
+   "out": 12.31,
+   "at": 8.52,
+   "camera": [
+    {
+     "t": 0,
+     "scale": 1.18,
+     "fx": 0.5,
+     "fy": 0.36
+    }
+   ],
+   "push": 0.8
+  },
+  {
+   "id": "s4",
+   "source": "main",
+   "in": 13.09,
+   "out": 14.63,
+   "at": 10.0,
+   "camera": [
+    {
+     "t": 0,
+     "scale": 1.04,
+     "fx": 0.5,
+     "fy": 0.4
+    }
+   ],
+   "push": 0.8
+  },
+  {
+   "id": "s5",
+   "source": "main",
+   "in": 15.58,
+   "out": 21.64,
+   "at": 11.54,
+   "camera": [
+    {
+     "t": 0,
+     "scale": 1.18,
+     "fx": 0.5,
+     "fy": 0.36
+    },
+    {
+     "t": 4.38,
+     "scale": 1.18,
+     "fx": 0.5,
+     "fy": 0.36
+    },
+    {
+     "t": 4.41,
+     "ease": "hold",
+     "scale": 1.04,
+     "fx": 0.5,
+     "fy": 0.4
+    }
+   ],
+   "push": 0.8
+  },
+  {
+   "id": "s6",
+   "source": "main",
+   "in": 22.69,
+   "out": 24.89,
+   "at": 17.6,
+   "camera": [
+    {
+     "t": 0,
+     "scale": 1.04,
+     "fx": 0.5,
+     "fy": 0.4
+    }
+   ],
+   "push": 0.8
+  },
+  {
+   "id": "s7",
+   "source": "main",
+   "in": 25.33,
+   "out": 27.5,
+   "at": 19.8,
+   "camera": [
+    {
+     "t": 0,
+     "scale": 1.18,
+     "fx": 0.5,
+     "fy": 0.36
+    },
+    {
+     "t": 0.33,
+     "scale": 1.18,
+     "fx": 0.5,
+     "fy": 0.36
+    },
+    {
+     "t": 0.61,
+     "ease": "expoOut",
+     "scale": 1.34,
+     "fx": 0.5,
+     "fy": 0.35
+    }
+   ],
+   "push": 0.8
+  }
+ ],
+ "layers": [
+  {
+   "id": "feed",
+   "type": "strip",
+   "at": 0,
+   "dur": 2.8,
+   "purpose": "Videos slide by behind the head: nobody stops",
+   "from": 560,
+   "z": "back",
+   "y": 330,
+   "w": 250,
+   "h": 310,
+   "time": 2.4,
+   "items": [
+    {
+     "icon": "play"
+    },
+    {
+     "icon": "camera"
+    },
+    {
+     "icon": "heart"
+    },
+    {
+     "icon": "play"
+    },
+    {
+     "icon": "star"
+    },
+    {
+     "icon": "chat"
+    },
+    {
+     "icon": "play"
+    }
+   ]
+  },
+  {
+   "id": "stop",
+   "type": "notify",
+   "at": 4.11,
+   "dur": 0.89,
+   "purpose": "One clear video gets the reaction",
+   "from": "GUIDE-A 3",
+   "x": 540,
+   "y": 1215,
+   "icon": "heart",
+   "title": "Someone stopped scrolling",
+   "text": "because the first line was clear",
+   "right": "now"
+  },
+  {
+   "id": "timer",
+   "type": "timer",
+   "at": 5.55,
+   "dur": 2.97,
+   "purpose": "Three seconds run as a ring",
+   "from": 0,
+   "x": 868,
+   "y": 330,
+   "r": 104,
+   "to": 3,
+   "suffix": "s",
+   "count": 2.72
+  },
+  {
+   "id": "ask",
+   "type": "notify",
+   "at": 8.52,
+   "dur": 1.48,
+   "purpose": "The question arrives as a phone message",
+   "from": "GUIDE-A 3",
+   "x": 540,
+   "y": 1215,
+   "icon": "chat",
+   "title": "Your viewer",
+   "text": "Is this for me?",
+   "right": "now"
+  },
+  {
+   "id": "p1",
+   "type": "chips",
+   "at": 10.0,
+   "dur": 1.54,
+   "purpose": "Point 1",
+   "from": "GUIDE-A 2",
+   "x": 140,
+   "y": 1270,
+   "items": [
+    {
+     "n": 1,
+     "label": "Say it\nfirst"
+    }
+   ]
+  },
+  {
+   "id": "p2",
+   "type": "stage",
+   "at": 11.75,
+   "dur": 1.56,
+   "purpose": "Before and after: with and without pauses",
+   "from": "GUIDE-A 3",
+   "look": "paper",
+   "blur": 0.2,
+   "camera": [
+    {
+     "t": 0,
+     "x": 540,
+     "y": 960,
+     "s": 1.12
+    },
+    {
+     "t": 0.4,
+     "x": 540,
+     "y": 960,
+     "s": 1,
+     "ease": "expoOut"
+    },
+    {
+     "t": 1.5,
+     "x": 540,
+     "y": 950,
+     "s": 1.03,
+     "ease": "linear"
+    }
+   ],
+   "items": [
+    {
+     "type": "chips",
+     "x": 540,
+     "y": 330,
+     "items": [
+      {
+       "n": 2
+      }
+     ]
+    },
+    {
+     "type": "compare",
+     "x": 540,
+     "y": 860,
+     "left": {
+      "icon": "clock",
+      "label": "with pauses"
+     },
+     "right": {
+      "icon": "bolt",
+      "label": "cut",
+      "at": 0.22
+     }
+    },
+    {
+     "type": "cluster",
+     "x": 540,
+     "y": 1400,
+     "align": "center",
+     "lines": [
+      {
+       "size": 96,
+       "words": [
+        {
+         "t": "cut",
+         "at": 0
+        },
+        {
+         "t": "the",
+         "at": 0.22
+        }
+       ]
+      },
+      {
+       "role": "key",
+       "size": 230,
+       "color": "accent",
+       "words": [
+        {
+         "t": "pauses",
+         "at": 0.42
+        }
+       ],
+       "font": "Instrument Serif",
+       "italic": true,
+       "weight": 400
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "p3",
+   "type": "stage",
+   "at": 13.31,
+   "dur": 2.64,
+   "purpose": "The big word really is big: one word at a time",
+   "from": "GUIDE-A 5",
+   "look": "cloth",
+   "items": [
+    {
+     "type": "words",
+     "size": 300,
+     "words": [
+      {
+       "t": "put",
+       "at": 0
+      },
+      {
+       "t": "the",
+       "at": 0.12
+      },
+      {
+       "t": "big",
+       "at": 0.36,
+       "size": 620,
+       "font": "Instrument Serif",
+       "italic": true,
+       "weight": 400
+      },
+      {
+       "t": "word",
+       "size": 380,
+       "at": 0.64
+      },
+      {
+       "t": "on",
+       "at": 0.92
+      },
+      {
+       "t": "screen",
+       "size": 360,
+       "at": 1.38,
+       "font": "Instrument Serif",
+       "italic": true,
+       "weight": 400
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "p4",
+   "type": "chips",
+   "at": 16.59,
+   "dur": 1.01,
+   "purpose": "Point 4, and nothing else moves",
+   "from": "GUIDE-A 2",
+   "x": 140,
+   "y": 1270,
+   "items": [
+    {
+     "n": 4,
+     "label": "One quiet\nmoment"
+    }
+   ]
+  },
+  {
+   "id": "list",
+   "type": "window",
+   "at": 18.75,
+   "dur": 3.22,
+   "purpose": "The lesson as a checklist: more effects no, less noise yes",
+   "from": "GUIDE-A 3",
+   "x": 540,
+   "y": 1270,
+   "w": 800,
+   "look": "dark",
+   "title": "good editing",
+   "size": 58,
+   "rows": [
+    {
+     "t": "More effects",
+     "icon": "cross",
+     "at": 0
+    },
+    {
+     "t": "Less noise",
+     "icon": "check",
+     "at": 1.38,
+     "hi": true
+    }
+   ]
+  },
+  {
+   "id": "low0",
+   "type": "lowblur",
+   "at": 0,
+   "dur": 11.75,
+   "purpose": "Soft dark zone keeps the captions readable",
+   "from": "GUIDE-A 1",
+   "h": 880,
+   "blur": 10,
+   "dark": 0.7
+  },
+  {
+   "id": "low1",
+   "type": "lowblur",
+   "at": 15.95,
+   "dur": 6.02,
+   "purpose": "Soft dark zone keeps the captions readable",
+   "from": "GUIDE-A 1",
+   "h": 880,
+   "blur": 10,
+   "dark": 0.7
+  }
+ ],
+ "transitions": [],
+ "allowed_words": [],
+ "finish": {
+  "vignette": 0.16,
+  "grain": 0.03
+ },
+ "export": {
+  "crf": 16
+ },
+ "captions": {
+  "style": {
+   "mode": "mix",
+   "size": 78,
+   "y": 1455,
+   "maxWidth": 880
+  },
+  "chunks": [
+   {
+    "at": 0.04,
+    "end": 1.74,
+    "words": [
+     {
+      "w": "Nobody",
+      "at": 0.04,
+      "end": 0.9
+     },
+     {
+      "w": "stops",
+      "at": 0.84,
+      "end": 1.36
+     },
+     {
+      "w": "for",
+      "at": 1.3,
+      "end": 1.62
+     },
+     {
+      "w": "a",
+      "at": 1.56,
+      "end": 1.8
+     }
+    ]
+   },
+   {
+    "at": 1.74,
+    "end": 2.84,
+    "words": [
+     {
+      "w": "perfect",
+      "at": 1.74,
+      "end": 2.2,
+      "key": true
+     },
+     {
+      "w": "video",
+      "at": 2.14,
+      "end": 2.68
+     }
+    ]
+   },
+   {
+    "at": 2.84,
+    "end": 5.04,
+    "words": [
+     {
+      "w": "They",
+      "at": 2.84,
+      "end": 3.3
+     },
+     {
+      "w": "stop",
+      "at": 3.24,
+      "end": 3.64
+     },
+     {
+      "w": "for",
+      "at": 3.58,
+      "end": 3.92
+     },
+     {
+      "w": "a",
+      "at": 3.86,
+      "end": 4.18
+     },
+     {
+      "w": "clear",
+      "at": 4.12,
+      "end": 4.36,
+      "key": true
+     },
+     {
+      "w": "one",
+      "at": 4.3,
+      "end": 4.88,
+      "key": true
+     }
+    ]
+   },
+   {
+    "at": 5.04,
+    "end": 5.82,
+    "words": [
+     {
+      "w": "In",
+      "at": 5.04,
+      "end": 5.22
+     },
+     {
+      "w": "the",
+      "at": 5.16,
+      "end": 5.4
+     },
+     {
+      "w": "first",
+      "at": 5.34,
+      "end": 5.62,
+      "key": true
+     },
+     {
+      "w": "three",
+      "at": 5.56,
+      "end": 5.88
+     }
+    ]
+   },
+   {
+    "at": 5.82,
+    "end": 6.76,
+    "words": [
+     {
+      "w": "seconds",
+      "at": 5.82,
+      "end": 6.32,
+      "key": true
+     },
+     {
+      "w": "your",
+      "at": 6.36,
+      "end": 6.64
+     },
+     {
+      "w": "viewer",
+      "at": 6.58,
+      "end": 6.82
+     }
+    ]
+   },
+   {
+    "at": 6.76,
+    "end": 8.56,
+    "words": [
+     {
+      "w": "asks",
+      "at": 6.76,
+      "end": 7.24
+     },
+     {
+      "w": "only",
+      "at": 7.18,
+      "end": 7.68
+     },
+     {
+      "w": "one",
+      "at": 7.62,
+      "end": 8.04,
+      "key": true
+     },
+     {
+      "w": "thing",
+      "at": 7.98,
+      "end": 8.4
+     }
+    ]
+   },
+   {
+    "at": 8.56,
+    "end": 10.04,
+    "words": [
+     {
+      "w": "Is",
+      "at": 8.56,
+      "end": 8.96
+     },
+     {
+      "w": "this",
+      "at": 8.9,
+      "end": 9.3
+     },
+     {
+      "w": "for",
+      "at": 9.24,
+      "end": 9.52
+     },
+     {
+      "w": "me?",
+      "at": 9.46,
+      "end": 9.88,
+      "key": true
+     }
+    ]
+   },
+   {
+    "at": 10.04,
+    "end": 11.75,
+    "words": [
+     {
+      "w": "So",
+      "at": 10.04,
+      "end": 10.44
+     },
+     {
+      "w": "say",
+      "at": 10.38,
+      "end": 10.66
+     },
+     {
+      "w": "it",
+      "at": 10.6,
+      "end": 10.92
+     },
+     {
+      "w": "first",
+      "at": 10.86,
+      "end": 11.42,
+      "key": true
+     }
+    ]
+   },
+   {
+    "at": 16.0,
+    "end": 17.64,
+    "words": [
+     {
+      "w": "leave",
+      "at": 16.0,
+      "end": 16.28
+     },
+     {
+      "w": "one",
+      "at": 16.22,
+      "end": 16.66,
+      "key": true
+     },
+     {
+      "w": "quiet",
+      "at": 16.6,
+      "end": 17.02,
+      "key": true
+     },
+     {
+      "w": "moment",
+      "at": 16.96,
+      "end": 17.48
+     }
+    ]
+   },
+   {
+    "at": 17.64,
+    "end": 18.75,
+    "words": [
+     {
+      "w": "Good",
+      "at": 17.64,
+      "end": 18.04
+     },
+     {
+      "w": "editing",
+      "at": 17.98,
+      "end": 18.36,
+      "key": true
+     },
+     {
+      "w": "isn't",
+      "at": 18.3,
+      "end": 18.82
+     }
+    ]
+   }
+  ]
+ },
+ "audio": {
+  "voice": {
+   "lufs": -16,
+   "denoise": 0.6,
+   "room": 0
+  },
+  "sfx": [
+   {
+    "id": "cue01",
+    "kind": "kit:swipe-slow-soft",
+    "at": 0,
+    "purpose": "cards slide",
+    "event": "feed"
+   },
+   {
+    "id": "cue02",
+    "kind": "kit:notification-message-in-soft",
+    "at": 4.11,
+    "purpose": "message arrives",
+    "event": "stop"
+   },
+   {
+    "id": "cue03",
+    "kind": "kit:time-stopwatch",
+    "at": 5.55,
+    "purpose": "timer runs",
+    "event": "timer"
+   },
+   {
+    "id": "cue04",
+    "kind": "kit:notification-message-in-soft",
+    "at": 8.52,
+    "purpose": "message arrives",
+    "event": "ask"
+   },
+   {
+    "id": "cue05",
+    "kind": "kit:pop-medium-in",
+    "at": 10.0,
+    "purpose": "number pops in",
+    "event": "p1"
+   },
+   {
+    "id": "cue06",
+    "kind": "kit:whoosh-medium-soft",
+    "at": 11.75,
+    "purpose": "scene change",
+    "event": "p2"
+   },
+   {
+    "id": "cue07",
+    "kind": "kit:impact-heavy-firm",
+    "at": 12.17,
+    "purpose": "big word",
+    "event": "p2/cluster pauses"
+   },
+   {
+    "id": "cue08",
+    "kind": "kit:whoosh-medium-soft",
+    "at": 13.31,
+    "purpose": "scene change",
+    "event": "p3"
+   },
+   {
+    "id": "cue09",
+    "kind": "kit:click-snap-soft",
+    "at": 13.67,
+    "purpose": "word lands",
+    "event": "p3/words big"
+   },
+   {
+    "id": "cue10",
+    "kind": "kit:click-snap-soft",
+    "at": 13.95,
+    "purpose": "word lands",
+    "event": "p3/words word"
+   },
+   {
+    "id": "cue11",
+    "kind": "kit:pop-medium-in",
+    "at": 16.59,
+    "purpose": "number pops in",
+    "event": "p4"
+   },
+   {
+    "id": "cue12",
+    "kind": "kit:click-mouse-soft",
+    "at": 18.75,
+    "purpose": "window opens",
+    "event": "list"
+   }
+  ],
+  "music": {
+   "mood": "tech",
+   "bpm": 112,
+   "seed": 6,
+   "under": 9,
+   "duck": 8,
+   "anchors": [
+    2.8,
+    5.0,
+    10.0,
+    11.81,
+    13.31,
+    17.6
+   ],
+   "sections": [
+    [
+     0,
+     2
+    ],
+    [
+     5.0,
+     1
+    ],
+    [
+     10.0,
+     2
+    ],
+    [
+     11.81,
+     3
+    ],
+    [
+     15.99,
+     0
+    ],
+    [
+     17.6,
+     2
+    ]
+   ],
+   "fade_out": 0.9
+  },
+  "master": {
+   "lufs": -14,
+   "tp": -1.5
+  }
+ }
+}

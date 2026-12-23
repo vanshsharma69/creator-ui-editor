@@ -1,0 +1,53 @@
+{
+ "_note": "Starting values per style. Always adapt colours to the footage and brand, and sizes with the text check.",
+ "creator-ui": {
+  "theme": {
+   "ink": "#0B1024",
+   "paper": "#F6F2E8",
+   "text": "#FFFFFF",
+   "accent": "#2F6BFF",
+   "accent2": "#7FA8FF",
+   "fontMain": "Inter Tight",
+   "fontKey": "Inter Tight",
+   "weightMain": 600,
+   "weightKey": 800,
+   "tracking": -0.04
+  },
+  "captions": {
+   "mode": "mix",
+   "size": 68,
+   "y": 1440,
+   "maxWidth": 860
+  },
+  "italic_word": {
+   "font": "Instrument Serif",
+   "italic": true,
+   "weight": 400
+  },
+  "look": "clean-bright",
+  "finish": {
+   "vignette": 0.16,
+   "grain": 0.03
+  },
+  "camera": {
+   "wide": 1.0,
+   "mid": 1.16,
+   "close": 1.34,
+   "push": 0.8
+  },
+  "music": {
+   "mood": "tech",
+   "under": 9,
+   "duck": 8
+  },
+  "sfx": "medium: pops, clicks, notification, whoosh",
+  "full_scene_share": [
+   0.4,
+   0.55
+  ],
+  "evidence": [
+   "REF-001",
+   "GUIDE-A 2:00-9:00"
+  ]
+ }
+}
